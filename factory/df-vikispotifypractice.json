@@ -1,0 +1,9 @@
+{
+	"name": "df-vikispotifypractice",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "5af0dfe0-2590-4c35-9140-a13560b1350e",
+		"tenantId": "e24ac094-efd8-4a6b-98d5-a129b32a8c9a"
+	}
+}
